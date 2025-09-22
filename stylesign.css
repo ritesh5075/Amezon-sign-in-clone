@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+.sign {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    padding: 20px 26px;
+    height: 40vh;
+    width: 23vw;
+    background-color: transparent;
+    border: 1px solid rgb(180, 179, 179);
+    border-radius: 2%;
+}
+
+.account {
+    margin: 0px 0px 10px;
+    padding: 0px 0px 4px;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    color: black;
+}
+
+.logo img {
+    height: 60px;
+}
+
+.site-logo {
+    display: flex;
+    justify-content: center;
+}
+
+span {
+    margin: 21px 0px 0px 0px;
+}
+
+.phone {
+    margin: 0px 0px 5px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.e-1 {
+    display: flex;
+    justify-content: center;
+}
+
+.email {
+    height: 30px;
+    width: 299px;
+    background: #fff;
+    border: 1px solid black;
+    outline: none;
+    border-radius: 4px;
+    color: black;
+    font-size: 12px;
+    padding: 3px 7px;
+}
+
+.email:hover {
+    outline: 3px solid rgb(176, 220, 235);
+    background-color: rgb(218, 229, 232);
+}
+
+.btn-click {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+#btn {
+    height: 2rem;
+    width: 310px;
+    background-color: hsl(50, 100%, 50%);
+    border: none;
+    color: black;
+    font-size: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.30s;
+}
+
+#btn:hover {
+    background-color: hsl(50, 91%, 45%);
+}
+
+
+.dont {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.use {
+    color: #007185;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.by-contain {
+    font-family: "Roboto", sans-serif;
+    margin: 16px 0px 14px;
+}
+
+.by {
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.shop {
+    font-family: "Roboto", sans-serif;
+    margin: 10px 0px 0px;
+}
+
+.use:hover {
+    color: rgb(198, 72, 0);
+}
+
+.buy {
+    margin: 0px 0px 4px;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.box-line {
+    margin: 20px 0px 14px;
+    border: 0;
+    border-top: 1px solid rgb(179, 177, 177);
+}
+
+.out-line {
+    margin: 45px 0px 14px;
+    border: 0;
+    border-top: 2px solid rgb(179, 177, 177);
+}
+
+
+.footer ul {
+    display: flex;
+    justify-content: center;
+    align-content: space-between;
+}
+
+.foot-list ul li {
+    font-family: "Roboto", sans-serif;
+    list-style: none;
+    margin: 18px 10px 10px 10px;
+    font-size: 13px;
+    color: #007185;
+    cursor: pointer;
+}
+
+.foot-list ul li:hover {
+    color: rgb(198, 72, 0);
+}
+
+.last {
+    display: flex;
+    justify-content: center;
+    font-size: 13px;
+}
+
+.new-amezon {
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    padding: 20px 8px 0px 7px;
+    font-size: 13px;
+}
+
+#btn_dark {
+    font-family: "Roboto", sans-serif;
+    padding: 10px 15px 10px 15px;
+    margin: 15px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    background-color: black;
+    font-size: 15px;
+}
+
+#btn_dark:hover{
+    background-color: rgb(30, 30, 30);
+    color: rgb(176, 174, 174);
+    
+}
